@@ -1,0 +1,17 @@
+{
+  "name": "video-feedback-skill",
+  "version": "1.0.0",
+  "description": "Agent skill: narrated screen recording to a qualified task list and brief",
+  "private": false,
+  "type": "module",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/LivioGama/video-feedback-skill.git" },
+  "scripts": {
+    "test": "bun test",
+    "typecheck": "bunx @typescript/native-preview --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "1.4.3",
+    "@typescript/native-preview": "7.0.0-dev.20260707.2"
+  }
+}
